@@ -4,6 +4,8 @@
 
 A Fabric mod for **Minecraft 26.1** that deepens **smelting** and **cooking** with **smoke** and **ventilation**.
 
+> **Beta:** Early development — features and balance may change; **bugs are possible**. Please report issues on [GitHub](https://github.com/GeoRgiO918/SmokyFirewood/issues).
+
 ## About
 
 Every **furnace** type produces smoke while burning. You need a proper **flue system** — **chimney blocks** and **pipe caps** — to get smoke out of enclosed rooms, or the air becomes hazardous.
