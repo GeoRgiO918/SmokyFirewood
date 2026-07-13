@@ -73,4 +73,4 @@ Smoke logic unit tests (no Minecraft):
 
 ## License
 
-[CC0-1.0](LICENSE)
+[MIT](LICENSE)
