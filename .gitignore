@@ -1,0 +1,55 @@
+# gradle / build
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric dev runtime
+
+run/
+
+# generated vanilla sources (large)
+
+vendor/
+
+# java crash logs
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# agent / local dev docs (not part of the mod)
+
+.cursor/
+docs/
+tmp/
+scripts/
+
+# github workflow templates (local only)
+
+.github/

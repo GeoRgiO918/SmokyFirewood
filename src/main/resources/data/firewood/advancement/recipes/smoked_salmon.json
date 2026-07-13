@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_salmon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "minecraft:salmon" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_salmon"]],
+  "rewards": {
+    "recipes": [
+      "firewood:smoked_salmon_from_chipped_smoking"
+    ]
+  }
+}

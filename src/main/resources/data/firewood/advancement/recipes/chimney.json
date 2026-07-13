@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fired_brick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "firewood:fired_furnace_brick" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_fired_brick"]],
+  "rewards": {
+    "recipes": [
+      "firewood:chimney",
+      "firewood:chimney_cap",
+      "firewood:firewood_stove"
+    ]
+  }
+}

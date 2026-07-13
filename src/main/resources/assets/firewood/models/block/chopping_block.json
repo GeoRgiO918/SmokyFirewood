@@ -1,0 +1,25 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "firewood:block/chopping_block_side",
+		"1": "firewood:block/chopping_block_end",
+		"particle": "firewood:block/chopping_block_side"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 2],
+			"to": [14, 4, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [1, 0, 13, 4], "texture": "#0"},
+				"east": {"uv": [1, 0, 13, 4], "texture": "#0"},
+				"south": {"uv": [1, 0, 13, 4], "texture": "#0"},
+				"west": {"uv": [1, 0, 13, 4], "texture": "#0"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#1"}
+			}
+		}
+	],
+	"display": {}
+}

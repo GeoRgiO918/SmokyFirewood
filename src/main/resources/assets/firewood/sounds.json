@@ -1,0 +1,11 @@
+{
+  "wood_split": {
+    "subtitle": "subtitles.firewood.wood_split",
+    "sounds": [
+      {
+        "name": "firewood:wood_split",
+        "stream": false
+      }
+    ]
+  }
+}

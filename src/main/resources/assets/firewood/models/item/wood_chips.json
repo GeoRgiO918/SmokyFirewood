@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "firewood:item/wood_chips"
+  },
+  "display": {
+    "gui": {
+      "scale": [0.82, 0.82, 0.82]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CW ",
+    "CSC",
+    " C "
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "W": "minecraft:wheat",
+    "S": "firewood:wood_chips"
+  },
+  "result": {
+    "id": "firewood:copper_bee_smoker",
+    "count": 1
+  }
+}

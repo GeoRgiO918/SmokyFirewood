@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "minecraft:sand" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_sand"]],
+  "rewards": {
+    "recipes": [
+      "firewood:silica_dust"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pipe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "firewood:metal_smoke_pipe" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_pipe"]],
+  "rewards": {
+    "recipes": [
+      "firewood:metal_chimney_cap"
+    ]
+  }
+}

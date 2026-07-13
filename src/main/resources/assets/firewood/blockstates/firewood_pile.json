@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "firewood:block/firewood_pile_placeholder"
+    }
+  }
+}

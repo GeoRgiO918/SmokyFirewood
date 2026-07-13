@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "C C",
+    "CCC"
+  ],
+  "key": {
+    "C": "firewood:chimney"
+  },
+  "result": {
+    "id": "firewood:chimney_cap",
+    "count": 3
+  }
+}

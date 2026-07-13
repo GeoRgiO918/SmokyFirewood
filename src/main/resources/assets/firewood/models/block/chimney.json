@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "firewood:block/chimney_side",
+    "end": "firewood:block/chimney_end"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_unfired_brick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "firewood:unfired_furnace_brick" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_unfired_brick"]],
+  "rewards": {
+    "recipes": [
+      "firewood:fired_furnace_brick_from_smelting"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "firewood:unfired_furnace_brick",
+  "result": {
+    "id": "firewood:fired_furnace_brick"
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

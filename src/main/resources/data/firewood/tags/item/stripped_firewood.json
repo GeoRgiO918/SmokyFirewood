@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "firewood:stripped_oak_firewood",
+    "firewood:stripped_spruce_firewood",
+    "firewood:stripped_birch_firewood",
+    "firewood:stripped_jungle_firewood",
+    "firewood:stripped_acacia_firewood",
+    "firewood:stripped_dark_oak_firewood",
+    "firewood:stripped_mangrove_firewood",
+    "firewood:stripped_cherry_firewood",
+    "firewood:stripped_pale_oak_firewood"
+  ]
+}

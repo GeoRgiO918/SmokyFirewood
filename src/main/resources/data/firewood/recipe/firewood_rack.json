@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "S S",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "firewood:firewood_rack",
+    "count": 1
+  }
+}

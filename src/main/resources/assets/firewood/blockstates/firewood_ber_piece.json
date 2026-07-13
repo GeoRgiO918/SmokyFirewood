@@ -1,0 +1,436 @@
+{
+  "variants": {
+    "slice=0,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s0"
+    },
+    "slice=1,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s1"
+    },
+    "slice=2,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s2"
+    },
+    "slice=3,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s3"
+    },
+    "slice=4,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s4"
+    },
+    "slice=5,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s5"
+    },
+    "slice=6,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s6"
+    },
+    "slice=7,wood=oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_oak_s7"
+    },
+    "slice=0,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s0"
+    },
+    "slice=1,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s1"
+    },
+    "slice=2,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s2"
+    },
+    "slice=3,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s3"
+    },
+    "slice=4,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s4"
+    },
+    "slice=5,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s5"
+    },
+    "slice=6,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s6"
+    },
+    "slice=7,wood=oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_oak_s7"
+    },
+    "slice=0,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s0"
+    },
+    "slice=1,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s1"
+    },
+    "slice=2,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s2"
+    },
+    "slice=3,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s3"
+    },
+    "slice=4,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s4"
+    },
+    "slice=5,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s5"
+    },
+    "slice=6,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s6"
+    },
+    "slice=7,wood=spruce,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_spruce_s7"
+    },
+    "slice=0,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s0"
+    },
+    "slice=1,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s1"
+    },
+    "slice=2,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s2"
+    },
+    "slice=3,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s3"
+    },
+    "slice=4,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s4"
+    },
+    "slice=5,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s5"
+    },
+    "slice=6,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s6"
+    },
+    "slice=7,wood=spruce,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_spruce_s7"
+    },
+    "slice=0,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s0"
+    },
+    "slice=1,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s1"
+    },
+    "slice=2,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s2"
+    },
+    "slice=3,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s3"
+    },
+    "slice=4,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s4"
+    },
+    "slice=5,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s5"
+    },
+    "slice=6,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s6"
+    },
+    "slice=7,wood=birch,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_birch_s7"
+    },
+    "slice=0,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s0"
+    },
+    "slice=1,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s1"
+    },
+    "slice=2,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s2"
+    },
+    "slice=3,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s3"
+    },
+    "slice=4,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s4"
+    },
+    "slice=5,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s5"
+    },
+    "slice=6,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s6"
+    },
+    "slice=7,wood=birch,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_birch_s7"
+    },
+    "slice=0,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s0"
+    },
+    "slice=1,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s1"
+    },
+    "slice=2,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s2"
+    },
+    "slice=3,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s3"
+    },
+    "slice=4,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s4"
+    },
+    "slice=5,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s5"
+    },
+    "slice=6,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s6"
+    },
+    "slice=7,wood=jungle,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_jungle_s7"
+    },
+    "slice=0,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s0"
+    },
+    "slice=1,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s1"
+    },
+    "slice=2,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s2"
+    },
+    "slice=3,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s3"
+    },
+    "slice=4,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s4"
+    },
+    "slice=5,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s5"
+    },
+    "slice=6,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s6"
+    },
+    "slice=7,wood=jungle,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_jungle_s7"
+    },
+    "slice=0,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s0"
+    },
+    "slice=1,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s1"
+    },
+    "slice=2,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s2"
+    },
+    "slice=3,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s3"
+    },
+    "slice=4,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s4"
+    },
+    "slice=5,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s5"
+    },
+    "slice=6,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s6"
+    },
+    "slice=7,wood=acacia,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_acacia_s7"
+    },
+    "slice=0,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s0"
+    },
+    "slice=1,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s1"
+    },
+    "slice=2,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s2"
+    },
+    "slice=3,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s3"
+    },
+    "slice=4,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s4"
+    },
+    "slice=5,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s5"
+    },
+    "slice=6,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s6"
+    },
+    "slice=7,wood=acacia,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_acacia_s7"
+    },
+    "slice=0,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s0"
+    },
+    "slice=1,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s1"
+    },
+    "slice=2,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s2"
+    },
+    "slice=3,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s3"
+    },
+    "slice=4,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s4"
+    },
+    "slice=5,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s5"
+    },
+    "slice=6,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s6"
+    },
+    "slice=7,wood=dark_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_dark_oak_s7"
+    },
+    "slice=0,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s0"
+    },
+    "slice=1,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s1"
+    },
+    "slice=2,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s2"
+    },
+    "slice=3,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s3"
+    },
+    "slice=4,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s4"
+    },
+    "slice=5,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s5"
+    },
+    "slice=6,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s6"
+    },
+    "slice=7,wood=dark_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_dark_oak_s7"
+    },
+    "slice=0,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s0"
+    },
+    "slice=1,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s1"
+    },
+    "slice=2,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s2"
+    },
+    "slice=3,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s3"
+    },
+    "slice=4,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s4"
+    },
+    "slice=5,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s5"
+    },
+    "slice=6,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s6"
+    },
+    "slice=7,wood=mangrove,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_mangrove_s7"
+    },
+    "slice=0,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s0"
+    },
+    "slice=1,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s1"
+    },
+    "slice=2,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s2"
+    },
+    "slice=3,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s3"
+    },
+    "slice=4,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s4"
+    },
+    "slice=5,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s5"
+    },
+    "slice=6,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s6"
+    },
+    "slice=7,wood=mangrove,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_mangrove_s7"
+    },
+    "slice=0,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s0"
+    },
+    "slice=1,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s1"
+    },
+    "slice=2,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s2"
+    },
+    "slice=3,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s3"
+    },
+    "slice=4,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s4"
+    },
+    "slice=5,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s5"
+    },
+    "slice=6,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s6"
+    },
+    "slice=7,wood=cherry,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_cherry_s7"
+    },
+    "slice=0,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s0"
+    },
+    "slice=1,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s1"
+    },
+    "slice=2,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s2"
+    },
+    "slice=3,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s3"
+    },
+    "slice=4,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s4"
+    },
+    "slice=5,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s5"
+    },
+    "slice=6,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s6"
+    },
+    "slice=7,wood=cherry,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_cherry_s7"
+    },
+    "slice=0,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s0"
+    },
+    "slice=1,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s1"
+    },
+    "slice=2,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s2"
+    },
+    "slice=3,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s3"
+    },
+    "slice=4,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s4"
+    },
+    "slice=5,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s5"
+    },
+    "slice=6,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s6"
+    },
+    "slice=7,wood=pale_oak,stripped=false": {
+      "model": "firewood:block/firewood_ber_piece_pale_oak_s7"
+    },
+    "slice=0,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s0"
+    },
+    "slice=1,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s1"
+    },
+    "slice=2,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s2"
+    },
+    "slice=3,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s3"
+    },
+    "slice=4,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s4"
+    },
+    "slice=5,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s5"
+    },
+    "slice=6,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s6"
+    },
+    "slice=7,wood=pale_oak,stripped=true": {
+      "model": "firewood:block/firewood_ber_piece_stripped_pale_oak_s7"
+    }
+  }
+}

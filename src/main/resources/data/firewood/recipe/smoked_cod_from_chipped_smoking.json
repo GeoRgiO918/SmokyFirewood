@@ -1,0 +1,13 @@
+{
+  "type": "firewood:chipped_smoking",
+  "category": "food",
+  "group": "chipped_smoking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": "minecraft:cod",
+  "chip": "firewood:wood_chips",
+  "result": {
+    "id": "firewood:smoked_cod"
+  },
+  "chips_consumed": 1
+}

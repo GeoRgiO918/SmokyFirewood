@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chips": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": "firewood:wood_chips" }
+        ]
+      }
+    }
+  },
+  "requirements": [["has_chips"]],
+  "rewards": {
+    "recipes": [
+      "firewood:wood_chips_block",
+      "firewood:copper_bee_smoker"
+    ]
+  }
+}

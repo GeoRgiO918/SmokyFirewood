@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "firewood:block/firewood_stove", "y": 180 }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "firewood:block/firewood_stove", "y": 270 }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "firewood:block/firewood_stove", "y": 0 }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "firewood:block/firewood_stove", "y": 90 }
+    }
+  ]
+}

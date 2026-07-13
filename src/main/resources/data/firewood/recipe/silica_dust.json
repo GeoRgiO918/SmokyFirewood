@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:flint",
+    "minecraft:sand",
+    "minecraft:gravel"
+  ],
+  "result": {
+    "id": "firewood:silica_dust",
+    "count": 2
+  }
+}

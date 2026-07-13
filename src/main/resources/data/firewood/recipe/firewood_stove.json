@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PBP",
+    "S S",
+    "SPS"
+  ],
+  "key": {
+    "P": "firewood:silica_dust",
+    "B": "minecraft:iron_block",
+    "S": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "firewood:firewood_stove",
+    "count": 1
+  }
+}

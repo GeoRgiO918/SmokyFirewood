@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": "firewood:fired_furnace_brick"
+  },
+  "result": {
+    "id": "firewood:chimney",
+    "count": 4
+  }
+}

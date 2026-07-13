@@ -1,0 +1,30 @@
+{
+	"required": true,
+	"package": "com.firewood.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractContainerMenuAccessor",
+		"AbstractFurnaceBlockEntityMixin",
+		"AbstractFurnaceMenuSmokerChipsMixin",
+		"AbstractFurnaceMenuWoodChipsQuickMoveMixin",
+		"AbstractFurnaceSmokeMixin",
+		"AreaEffectCloudAccessor",
+		"AreaEffectCloudMixin",
+		"CampfireBlockMixin",
+		"BeehiveBlockEntityMixin",
+		"SmokerBlockEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"client": [
+		"AbstractContainerScreenWoodChipsMixin",
+		"ClientPacketListenerFirewoodRackMixin",
+		"ClientLevelFirewoodRackMixin",
+		"ClientPacketListenerFirewoodStoveMixin",
+		"ClientLevelFirewoodStoveMixin"
+	],
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

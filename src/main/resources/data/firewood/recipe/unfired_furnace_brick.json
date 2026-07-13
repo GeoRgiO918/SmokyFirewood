@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:clay_ball",
+    "firewood:silica_dust"
+  ],
+  "result": {
+    "id": "firewood:unfired_furnace_brick",
+    "count": 1
+  }
+}
